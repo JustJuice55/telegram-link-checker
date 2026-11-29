@@ -16,7 +16,7 @@ The first release covers jobs in Russia and Turkey, and education in Uzbekistan.
 
 ### Public community preview directory
 
-Checked: **2026-11-28T14:11:17Z** (UTC). 34 listed communities from 36 distinct candidates.
+Checked: **2026-11-29T14:14:03Z** (UTC). 34 listed communities from 36 distinct candidates.
 Checks: community_preview=34, contact_only=2, bot_preview=0, inconclusive=0.
 
 Only previews with member/subscriber evidence are listed. A fresh public preview is not an endorsement or verification of activity, safety, or geography.
@@ -26,50 +26,50 @@ Country and topic labels are TGDen's existing source filters. Counts below come 
 
 | Community | Preview count | Public links |
 | --- | ---: | --- |
-| РАБОТА ВАХТА МОСКВА СПБ | 721,326 | [@vakansiit](https://t.me/vakansiit) · [TGDen card](https://tgden.com/en/chat/vakansiit?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Москвада Работа Tayanch | 154 | [@ishlarim_maskvada](https://t.me/ishlarim_maskvada) · [TGDen card](https://tgden.com/en/chat/ishlarim_maskvada?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| РАБОТА \| ВАКАНСИИ | 315,612 | [@moskva_vakhta_udalennaya_rf](https://t.me/moskva_vakhta_udalennaya_rf) · [TGDen card](https://tgden.com/en/chat/moskva_vakhta_udalennaya_rf?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Внимание Работа Москва | 216,646 | [@maskvadagi_tayanch](https://t.me/maskvadagi_tayanch) · [TGDen card](https://tgden.com/en/chat/maskvadagi_tayanch?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| TAYANCH ISH \| МОСКВА РАБОТА 🔵 | 199,024 | [@rabota_tayanchuy](https://t.me/rabota_tayanchuy) · [TGDen card](https://tgden.com/en/chat/rabota_tayanchuy?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Мари про вакансии — инфобизнес | 190,518 | [@mari_vakansii](https://t.me/mari_vakansii) · [TGDen card](https://tgden.com/en/chat/mari_vakansii?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Вакансии ЕКБ \| Работа | 131,414 | [@ekaterinburge_podrabotkaq](https://t.me/ekaterinburge_podrabotkaq) · [TGDen card](https://tgden.com/en/chat/ekaterinburge_podrabotkaq?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Работа Вакансии ВАХТОЙ | 129,506 | [@vakhta_rossia_rf](https://t.me/vakhta_rossia_rf) · [TGDen card](https://tgden.com/en/chat/vakhta_rossia_rf?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Вакансии Крым \| Работа | 115,121 | [@krymu_podrabotka](https://t.me/krymu_podrabotka) · [TGDen card](https://tgden.com/en/chat/krymu_podrabotka?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Крым — Вакансии Работа | 114,510 | [@podrabotka_krymu](https://t.me/podrabotka_krymu) · [TGDen card](https://tgden.com/en/chat/podrabotka_krymu?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Самара — Вакансии Работа | 96,437 | [@podrabotka_samareq](https://t.me/podrabotka_samareq) · [TGDen card](https://tgden.com/en/chat/podrabotka_samareq?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| РАБОТА ВАХТА МОСКВА СПБ | 720,193 | [@vakansiit](https://t.me/vakansiit) · [TGDen card](https://tgden.com/en/chat/vakansiit?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Москвада Работа Tayanch | 152 | [@ishlarim_maskvada](https://t.me/ishlarim_maskvada) · [TGDen card](https://tgden.com/en/chat/ishlarim_maskvada?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| РАБОТА \| ВАКАНСИИ | 312,121 | [@moskva_vakhta_udalennaya_rf](https://t.me/moskva_vakhta_udalennaya_rf) · [TGDen card](https://tgden.com/en/chat/moskva_vakhta_udalennaya_rf?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Внимание Работа Москва | 215,792 | [@maskvadagi_tayanch](https://t.me/maskvadagi_tayanch) · [TGDen card](https://tgden.com/en/chat/maskvadagi_tayanch?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| TAYANCH ISH \| МОСКВА РАБОТА 🔵 | 198,939 | [@rabota_tayanchuy](https://t.me/rabota_tayanchuy) · [TGDen card](https://tgden.com/en/chat/rabota_tayanchuy?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Мари про вакансии — инфобизнес | 190,459 | [@mari_vakansii](https://t.me/mari_vakansii) · [TGDen card](https://tgden.com/en/chat/mari_vakansii?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Вакансии ЕКБ \| Работа | 131,203 | [@ekaterinburge_podrabotkaq](https://t.me/ekaterinburge_podrabotkaq) · [TGDen card](https://tgden.com/en/chat/ekaterinburge_podrabotkaq?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Работа Вакансии ВАХТОЙ | 129,141 | [@vakhta_rossia_rf](https://t.me/vakhta_rossia_rf) · [TGDen card](https://tgden.com/en/chat/vakhta_rossia_rf?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Вакансии Крым \| Работа | 115,115 | [@krymu_podrabotka](https://t.me/krymu_podrabotka) · [TGDen card](https://tgden.com/en/chat/krymu_podrabotka?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Крым — Вакансии Работа | 114,499 | [@podrabotka_krymu](https://t.me/podrabotka_krymu) · [TGDen card](https://tgden.com/en/chat/podrabotka_krymu?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Самара — Вакансии Работа | 96,422 | [@podrabotka_samareq](https://t.me/podrabotka_samareq) · [TGDen card](https://tgden.com/en/chat/podrabotka_samareq?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
 
 #### Turkey · Jobs (12)
 
 | Community | Preview count | Public links |
 | --- | ---: | --- |
-| Turkiyada ishlar 🇺🇿🇹🇷 | 56,407 | [@turkiyada_vakansiya](https://t.me/turkiyada_vakansiya) · [TGDen card](https://tgden.com/en/chat/turkiyada_vakansiya?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Turkiyada Ishlar \| O&\#x27;zbeklar uchun | 21,325 | [@turkiyau](https://t.me/turkiyau) · [TGDen card](https://tgden.com/en/chat/turkiyau?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| 🇹🇷TURKIYADAGI 🇺🇿ÖZBEKLARGA🇺🇿ISH🤝 | 20,573 | [@turkiyadaa_ishlar](https://t.me/turkiyadaa_ishlar) · [TGDen card](https://tgden.com/en/chat/turkiyadaa_ishlar?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Стамбул работа | 6,868 | [@stambyl_rabota](https://t.me/stambyl_rabota) · [TGDen card](https://tgden.com/en/chat/stambyl_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Работа в Турции | 6,705 | [@rabota_inturkey](https://t.me/rabota_inturkey) · [TGDen card](https://tgden.com/en/chat/rabota_inturkey?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Работа в Турции | 4,963 | [@job_in_tr](https://t.me/job_in_tr) · [TGDen card](https://tgden.com/en/chat/job_in_tr?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Стамбул 🇹🇷 Работа, Услуги, Объявления | 3,875 | [@stambulrabota](https://t.me/stambulrabota) · [TGDen card](https://tgden.com/en/chat/stambulrabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Анталья работа вакансии | 3,753 | [@antaliya_rabota](https://t.me/antaliya_rabota) · [TGDen card](https://tgden.com/en/chat/antaliya_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| 𝗧𝗨𝗥𝗞𝗜𝗬𝗔𝗗𝗔 𝗜𝗦𝗛 | 2,916 | [@sansantaly20](https://t.me/sansantaly20) · [TGDen card](https://tgden.com/en/chat/sansantaly20?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| TURKIYA\_ISHONCHLI\_ISH Истанбул иш Вакансии в Турции | 2,689 | [@istanbul_ish_ishonchli](https://t.me/istanbul_ish_ishonchli) · [TGDen card](https://tgden.com/en/chat/istanbul_ish_ishonchli?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Аланья работа | 2,822 | [@alaniya_rabota](https://t.me/alaniya_rabota) · [TGDen card](https://tgden.com/en/chat/alaniya_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Turkiyada ishlar 🇺🇿🇹🇷 | 56,355 | [@turkiyada_vakansiya](https://t.me/turkiyada_vakansiya) · [TGDen card](https://tgden.com/en/chat/turkiyada_vakansiya?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Turkiyada Ishlar \| O&\#x27;zbeklar uchun | 21,354 | [@turkiyau](https://t.me/turkiyau) · [TGDen card](https://tgden.com/en/chat/turkiyau?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| 🇹🇷TURKIYADAGI 🇺🇿ÖZBEKLARGA🇺🇿ISH🤝 | 20,661 | [@turkiyadaa_ishlar](https://t.me/turkiyadaa_ishlar) · [TGDen card](https://tgden.com/en/chat/turkiyadaa_ishlar?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Стамбул работа | 6,864 | [@stambyl_rabota](https://t.me/stambyl_rabota) · [TGDen card](https://tgden.com/en/chat/stambyl_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Работа в Турции | 6,709 | [@rabota_inturkey](https://t.me/rabota_inturkey) · [TGDen card](https://tgden.com/en/chat/rabota_inturkey?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Работа в Турции | 4,957 | [@job_in_tr](https://t.me/job_in_tr) · [TGDen card](https://tgden.com/en/chat/job_in_tr?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Стамбул 🇹🇷 Работа, Услуги, Объявления | 3,887 | [@stambulrabota](https://t.me/stambulrabota) · [TGDen card](https://tgden.com/en/chat/stambulrabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Анталья работа вакансии | 3,752 | [@antaliya_rabota](https://t.me/antaliya_rabota) · [TGDen card](https://tgden.com/en/chat/antaliya_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| 𝗧𝗨𝗥𝗞𝗜𝗬𝗔𝗗𝗔 𝗜𝗦𝗛 | 2,912 | [@sansantaly20](https://t.me/sansantaly20) · [TGDen card](https://tgden.com/en/chat/sansantaly20?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| TURKIYA\_ISHONCHLI\_ISH Истанбул иш Вакансии в Турции | 2,683 | [@istanbul_ish_ishonchli](https://t.me/istanbul_ish_ishonchli) · [TGDen card](https://tgden.com/en/chat/istanbul_ish_ishonchli?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Аланья работа | 2,821 | [@alaniya_rabota](https://t.me/alaniya_rabota) · [TGDen card](https://tgden.com/en/chat/alaniya_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
 | Работа в Турции | 1,194 | [@rabota_v_tursii](https://t.me/rabota_v_tursii) · [TGDen card](https://tgden.com/en/chat/rabota_v_tursii?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
 
 #### Uzbekistan · Education (11)
 
 | Community | Preview count | Public links |
 | --- | ---: | --- |
-| INGLIZ QUIZ | 17,635 | [@ingliz_testi](https://t.me/ingliz_testi) · [TGDen card](https://tgden.com/en/chat/ingliz_testi?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Ingiliz tilidan \| Quiz testlar📘 | 27,265 | [@ingliztestlarr](https://t.me/ingliztestlarr) · [TGDen card](https://tgden.com/en/chat/ingliztestlarr?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| INGLIZ TILIDAN QUIZ | 29,105 | [@ingiliz_quiz_testt](https://t.me/ingiliz_quiz_testt) · [TGDen card](https://tgden.com/en/chat/ingiliz_quiz_testt?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| ЭЛИТНАЯ ШКОЛА\.РУССКИЙ ЯЗЫК \+ HD TV | 22,460 | [@e_maktab_rus_tili](https://t.me/e_maktab_rus_tili) · [TGDen card](https://tgden.com/en/chat/e_maktab_rus_tili?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| 🏛️ HUQUQ \| QUIZ TEST 🏛️ | 17,450 | [@huquqiy_talimot](https://t.me/huquqiy_talimot) · [TGDen card](https://tgden.com/en/chat/huquqiy_talimot?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| 🟡 Ассоциация Репетиторов\.uz | 13,004 | [@repetitori_uroki_studenti](https://t.me/repetitori_uroki_studenti) · [TGDen card](https://tgden.com/en/chat/repetitori_uroki_studenti?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| 📚 Ona tili va adabiyot 📚 Quiz testlar | 12,543 | [@quiz_testlar_ona_tili_adabiyot](https://t.me/quiz_testlar_ona_tili_adabiyot) · [TGDen card](https://tgden.com/en/chat/quiz_testlar_ona_tili_adabiyot?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Ingliz quiz testlar🇺🇿 | 11,222 | [@ingliz_tili6](https://t.me/ingliz_tili6) · [TGDen card](https://tgden.com/en/chat/ingliz_tili6?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Сапфирия бепул курслари | 9,352 | [@sapfiriyabepulkurslari](https://t.me/sapfiriyabepulkurslari) · [TGDen card](https://tgden.com/en/chat/sapfiriyabepulkurslari?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| BIOLOGIYA \| KIMYO Quiz Testlar | 8,574 | [@kimyo_biologiya_testlar_uz](https://t.me/kimyo_biologiya_testlar_uz) · [TGDen card](https://tgden.com/en/chat/kimyo_biologiya_testlar_uz?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
-| Ona\-tili va Adabiyot fanlaridan quiz testlar📖📚 | 5,682 | [@quiz_testlar_adabiyot](https://t.me/quiz_testlar_adabiyot) · [TGDen card](https://tgden.com/en/chat/quiz_testlar_adabiyot?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| INGLIZ QUIZ | 17,578 | [@ingliz_testi](https://t.me/ingliz_testi) · [TGDen card](https://tgden.com/en/chat/ingliz_testi?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Ingiliz tilidan \| Quiz testlar📘 | 26,883 | [@ingliztestlarr](https://t.me/ingliztestlarr) · [TGDen card](https://tgden.com/en/chat/ingliztestlarr?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| INGLIZ TILIDAN QUIZ | 29,175 | [@ingiliz_quiz_testt](https://t.me/ingiliz_quiz_testt) · [TGDen card](https://tgden.com/en/chat/ingiliz_quiz_testt?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| ЭЛИТНАЯ ШКОЛА\.РУССКИЙ ЯЗЫК \+ HD TV | 22,446 | [@e_maktab_rus_tili](https://t.me/e_maktab_rus_tili) · [TGDen card](https://tgden.com/en/chat/e_maktab_rus_tili?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| 🏛️ HUQUQ \| QUIZ TEST 🏛️ | 17,417 | [@huquqiy_talimot](https://t.me/huquqiy_talimot) · [TGDen card](https://tgden.com/en/chat/huquqiy_talimot?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| 🟡 Ассоциация Репетиторов\.uz | 13,195 | [@repetitori_uroki_studenti](https://t.me/repetitori_uroki_studenti) · [TGDen card](https://tgden.com/en/chat/repetitori_uroki_studenti?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| 📚 Ona tili va adabiyot 📚 Quiz testlar | 12,523 | [@quiz_testlar_ona_tili_adabiyot](https://t.me/quiz_testlar_ona_tili_adabiyot) · [TGDen card](https://tgden.com/en/chat/quiz_testlar_ona_tili_adabiyot?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Ingliz quiz testlar🇺🇿 | 10,912 | [@ingliz_tili6](https://t.me/ingliz_tili6) · [TGDen card](https://tgden.com/en/chat/ingliz_tili6?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Сапфирия бепул курслари | 9,355 | [@sapfiriyabepulkurslari](https://t.me/sapfiriyabepulkurslari) · [TGDen card](https://tgden.com/en/chat/sapfiriyabepulkurslari?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| BIOLOGIYA \| KIMYO Quiz Testlar | 8,608 | [@kimyo_biologiya_testlar_uz](https://t.me/kimyo_biologiya_testlar_uz) · [TGDen card](https://tgden.com/en/chat/kimyo_biologiya_testlar_uz?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
+| Ona\-tili va Adabiyot fanlaridan quiz testlar📖📚 | 5,676 | [@quiz_testlar_adabiyot](https://t.me/quiz_testlar_adabiyot) · [TGDen card](https://tgden.com/en/chat/quiz_testlar_adabiyot?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map) |
 
 Source: the [TGDen public API](https://tgden.com/api/v1/chats), three cohorts of at most 12 candidates; see [JSON data](data/communities.json) and [check audit](reports/directory-checks.json).
 
