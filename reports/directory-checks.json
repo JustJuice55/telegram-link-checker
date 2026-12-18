@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "update_status": "complete",
-  "checked_at": "2026-12-17T11:39:52Z",
+  "checked_at": "2026-12-18T11:17:32Z",
   "sources": [
     "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
     "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
@@ -14,56 +14,56 @@
     {
       "status": "community_preview",
       "title": "РАБОТА ВАХТА МОСКВА СПБ",
-      "members_count": 852504,
-      "evidence": "tgme_page_extra contains: 852 504 members",
+      "members_count": 798567,
+      "evidence": "tgme_page_extra contains: 798 567 members",
       "http_status": 200,
       "url": "https://t.me/vakansiit",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "РАБОТА | ВАКАНСИИ",
-      "members_count": 303675,
-      "evidence": "tgme_page_extra contains: 303 675 members",
+      "members_count": 303555,
+      "evidence": "tgme_page_extra contains: 303 555 members",
       "http_status": 200,
       "url": "https://t.me/moskva_vakhta_udalennaya_rf",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "МОСКВА Работа | Вакансии в Москве | МО | МСК |",
-      "members_count": 290098,
-      "evidence": "tgme_page_extra contains: 290 098 members",
+      "members_count": 289505,
+      "evidence": "tgme_page_extra contains: 289 505 members",
       "http_status": 200,
       "url": "https://t.me/moskvan_rabota",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "MOSKVADA ISHLAR РАБОТА",
-      "members_count": 276129,
-      "evidence": "tgme_page_extra contains: 276 129 members",
+      "members_count": 275731,
+      "evidence": "tgme_page_extra contains: 275 731 members",
       "http_status": 200,
       "url": "https://t.me/maskva_tayanch1",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Внимание Работа Элонлари",
-      "members_count": 263878,
-      "evidence": "tgme_page_extra contains: 263 878 members",
+      "members_count": 263777,
+      "evidence": "tgme_page_extra contains: 263 777 members",
       "http_status": 200,
       "url": "https://t.me/maskvadagi_tayanch",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Москва Работа | TAYANCH MOSKVA",
-      "members_count": 191569,
-      "evidence": "tgme_page_extra contains: 191 569 members",
+      "members_count": 191337,
+      "evidence": "tgme_page_extra contains: 191 337 members",
       "http_status": 200,
       "url": "https://t.me/tayanchuyish",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "contact_only",
@@ -72,259 +72,259 @@
       "evidence": "Generic Telegram contact prompt observed; community membership evidence absent.",
       "http_status": 200,
       "url": "https://t.me/dennochishlar02",
-      "checked_at": "2026-12-17T11:39:52Z"
-    },
-    {
-      "status": "community_preview",
-      "title": "TAYANCH ISH | МОСКВА РАБОТА 🔵",
-      "members_count": 188470,
-      "evidence": "tgme_page_extra contains: 188 470 members",
-      "http_status": 200,
-      "url": "https://t.me/rabota_tayanchuy",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Мари про вакансии — инфобизнес",
-      "members_count": 189959,
-      "evidence": "tgme_page_extra contains: 189 959 members",
+      "members_count": 189897,
+      "evidence": "tgme_page_extra contains: 189 897 members",
       "http_status": 200,
       "url": "https://t.me/mari_vakansii",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
+    },
+    {
+      "status": "community_preview",
+      "title": "TAYANCH ISH | МОСКВА РАБОТА 🔵",
+      "members_count": 188467,
+      "evidence": "tgme_page_extra contains: 188 467 members",
+      "http_status": 200,
+      "url": "https://t.me/rabota_tayanchuy",
+      "checked_at": "2026-12-18T11:17:32Z"
+    },
+    {
+      "status": "community_preview",
+      "title": "Зеленоград Работа | Вакансии",
+      "members_count": 200000,
+      "evidence": "tgme_page_extra contains: 200 000 members",
+      "http_status": 200,
+      "url": "https://t.me/zelenograd6",
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Вакансии Крым",
-      "members_count": 139344,
-      "evidence": "tgme_page_extra contains: 139 344 members",
+      "members_count": 139339,
+      "evidence": "tgme_page_extra contains: 139 339 members",
       "http_status": 200,
       "url": "https://t.me/rabota_krymg",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Вакансии ЕКБ | Работа",
-      "members_count": 131204,
-      "evidence": "tgme_page_extra contains: 131 204 members",
+      "members_count": 131200,
+      "evidence": "tgme_page_extra contains: 131 200 members",
       "http_status": 200,
       "url": "https://t.me/ekaterinburge_podrabotkaq",
-      "checked_at": "2026-12-17T11:39:52Z"
-    },
-    {
-      "status": "community_preview",
-      "title": "Работа Вакансии ВАХТОЙ",
-      "members_count": 125170,
-      "evidence": "tgme_page_extra contains: 125 170 members",
-      "http_status": 200,
-      "url": "https://t.me/vakhta_rossia_rf",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Turkiyada ishlar 🇺🇿🇹🇷",
-      "members_count": 55239,
-      "evidence": "tgme_page_extra contains: 55 239 members",
+      "members_count": 55182,
+      "evidence": "tgme_page_extra contains: 55 182 members",
       "http_status": 200,
       "url": "https://t.me/turkiyada_vakansiya",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Turkiyada Ishlar | O'zbeklar uchun",
-      "members_count": 21340,
-      "evidence": "tgme_page_extra contains: 21 340 members",
+      "members_count": 21353,
+      "evidence": "tgme_page_extra contains: 21 353 members",
       "http_status": 200,
       "url": "https://t.me/turkiyau",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "🇹🇷TURKIYADAGI 🇺🇿ÖZBEKLARGA🇺🇿ISH🤝",
-      "members_count": 20892,
-      "evidence": "tgme_page_extra contains: 20 892 members",
+      "members_count": 20668,
+      "evidence": "tgme_page_extra contains: 20 668 members",
       "http_status": 200,
       "url": "https://t.me/turkiyadaa_ishlar",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "МЕРСИН ЧАТ | ЖИЗНЬ•РАБОТА•ЗНАКОМСТВА",
-      "members_count": 13788,
-      "evidence": "tgme_page_extra contains: 13 788 members",
+      "members_count": 13783,
+      "evidence": "tgme_page_extra contains: 13 783 members",
       "http_status": 200,
       "url": "https://t.me/mersin_777",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Стамбул работа",
-      "members_count": 6779,
-      "evidence": "tgme_page_extra contains: 6 779 members",
+      "members_count": 6778,
+      "evidence": "tgme_page_extra contains: 6 778 members",
       "http_status": 200,
       "url": "https://t.me/stambyl_rabota",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Работа в Турции",
-      "members_count": 6815,
-      "evidence": "tgme_page_extra contains: 6 815 members",
+      "members_count": 6830,
+      "evidence": "tgme_page_extra contains: 6 830 members",
       "http_status": 200,
       "url": "https://t.me/rabota_inturkey",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Анталья | Турция - Работа Вакансии",
-      "members_count": 5978,
-      "evidence": "tgme_page_extra contains: 5 978 members",
+      "members_count": 5981,
+      "evidence": "tgme_page_extra contains: 5 981 members",
       "http_status": 200,
       "url": "https://t.me/antalia_work",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "ТУРЦИЯ РАБОТА: ВАКАНСИИ И РЕЗЮМЕ",
-      "members_count": 5624,
-      "evidence": "tgme_page_extra contains: 5 624 members",
+      "members_count": 5643,
+      "evidence": "tgme_page_extra contains: 5 643 members",
       "http_status": 200,
       "url": "https://t.me/turkworks",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Работа в Турции",
-      "members_count": 4885,
-      "evidence": "tgme_page_extra contains: 4 885 members",
+      "members_count": 4883,
+      "evidence": "tgme_page_extra contains: 4 883 members",
       "http_status": 200,
       "url": "https://t.me/job_in_tr",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Услуги Работа Фетхие",
-      "members_count": 4784,
-      "evidence": "tgme_page_extra contains: 4 784 members",
+      "members_count": 4795,
+      "evidence": "tgme_page_extra contains: 4 795 members",
       "http_status": 200,
       "url": "https://t.me/rabota_fethie",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Турция 🇹🇷 Стамбул - Работа Услуги.",
-      "members_count": 3921,
-      "evidence": "tgme_page_extra contains: 3 921 members",
+      "members_count": 3915,
+      "evidence": "tgme_page_extra contains: 3 915 members",
       "http_status": 200,
       "url": "https://t.me/istanbul_uslugi",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Стамбул 🇹🇷 Работа, Услуги, Объявления",
-      "members_count": 3884,
-      "evidence": "tgme_page_extra contains: 3 884 members",
+      "members_count": 3889,
+      "evidence": "tgme_page_extra contains: 3 889 members",
       "http_status": 200,
       "url": "https://t.me/stambulrabota",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "TEST BAZA",
-      "members_count": 1793,
-      "evidence": "tgme_page_extra contains: 1 793 subscribers",
+      "members_count": 1815,
+      "evidence": "tgme_page_extra contains: 1 815 subscribers",
       "http_status": 200,
       "url": "https://t.me/ingiliztilidan",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Ingliz tilidan testlar",
-      "members_count": 40767,
-      "evidence": "tgme_page_extra contains: 40 767 members",
+      "members_count": 38751,
+      "evidence": "tgme_page_extra contains: 38 751 members",
       "http_status": 200,
       "url": "https://t.me/ingilizga",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "BIOLOGIYA | KIMYO Quiz Testlar",
-      "members_count": 39140,
-      "evidence": "tgme_page_extra contains: 39 140 members",
+      "members_count": 39125,
+      "evidence": "tgme_page_extra contains: 39 125 members",
       "http_status": 200,
       "url": "https://t.me/biologiya_kimyo_quiz_testlari_uz",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "INGLIZ TILIDAN QUIZ",
-      "members_count": 29827,
-      "evidence": "tgme_page_extra contains: 29 827 members",
+      "members_count": 31027,
+      "evidence": "tgme_page_extra contains: 31 027 members",
       "http_status": 200,
       "url": "https://t.me/ingiliz_quiz_testt",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "🌱KIMYO BIOLOGIYA QUIZ TESTLAR 🌱",
-      "members_count": 25127,
-      "evidence": "tgme_page_extra contains: 25 127 members",
+      "members_count": 25082,
+      "evidence": "tgme_page_extra contains: 25 082 members",
       "http_status": 200,
       "url": "https://t.me/kimyo_biologiya_quiz_testlaruzb",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "ЭЛИТНАЯ ШКОЛА.РУССКИЙ ЯЗЫК + HD TV",
-      "members_count": 22569,
-      "evidence": "tgme_page_extra contains: 22 569 members",
+      "members_count": 22579,
+      "evidence": "tgme_page_extra contains: 22 579 members",
       "http_status": 200,
       "url": "https://t.me/e_maktab_rus_tili",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "Ingiliz tilidan | Testlar",
-      "members_count": 18721,
-      "evidence": "tgme_page_extra contains: 18 721 members",
+      "members_count": 18674,
+      "evidence": "tgme_page_extra contains: 18 674 members",
       "http_status": 200,
       "url": "https://t.me/ingliztestlarr",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "BIOLOGIYA KIMYO QUIZ TESTLAR",
-      "members_count": 18481,
-      "evidence": "tgme_page_extra contains: 18 481 members",
+      "members_count": 18459,
+      "evidence": "tgme_page_extra contains: 18 459 members",
       "http_status": 200,
       "url": "https://t.me/kimyo_biologiyax",
-      "checked_at": "2026-12-17T11:39:52Z"
-    },
-    {
-      "status": "community_preview",
-      "title": "\"HUQUQ | TEST GURUH\"",
-      "members_count": 16765,
-      "evidence": "tgme_page_extra contains: 16 765 members",
-      "http_status": 200,
-      "url": "https://t.me/huquqiy_talimot",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "INGLIZ TILI | Quiz Testlar",
-      "members_count": 16543,
-      "evidence": "tgme_page_extra contains: 16 543 members",
+      "members_count": 16534,
+      "evidence": "tgme_page_extra contains: 16 534 members",
       "http_status": 200,
       "url": "https://t.me/ingliz_sertifikat_testlar",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
+    },
+    {
+      "status": "community_preview",
+      "title": "\"HUQUQ | TEST GURUH\"",
+      "members_count": 16725,
+      "evidence": "tgme_page_extra contains: 16 725 members",
+      "http_status": 200,
+      "url": "https://t.me/huquqiy_talimot",
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "community_preview",
       "title": "INGLIZ QUIZ",
-      "members_count": 15120,
-      "evidence": "tgme_page_extra contains: 15 120 members",
+      "members_count": 15093,
+      "evidence": "tgme_page_extra contains: 15 093 members",
       "http_status": 200,
       "url": "https://t.me/ingliz_testi",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     },
     {
       "status": "contact_only",
@@ -333,7 +333,7 @@
       "evidence": "Generic Telegram contact prompt observed; community membership evidence absent.",
       "http_status": 200,
       "url": "https://t.me/ingliztilidantestlar3",
-      "checked_at": "2026-12-17T11:39:52Z"
+      "checked_at": "2026-12-18T11:17:32Z"
     }
   ]
 }
