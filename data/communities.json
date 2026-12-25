@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T12:26:04Z",
+  "checked_at": "2026-12-25T12:12:02Z",
   "sources": [
     "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
     "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
@@ -27,387 +27,387 @@
     {
       "username": "moskva_v_moskve_obshchepite",
       "title": "📣Работа и Вакансии",
-      "members_count": 1043663,
+      "members_count": 1016792,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/moskva_v_moskve_obshchepite",
       "tgden_url": "https://tgden.com/en/chat/moskva_v_moskve_obshchepite?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "vakansiit",
       "title": "РАБОТА ВАХТА МОСКВА СПБ",
-      "members_count": 747710,
+      "members_count": 740581,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/vakansiit",
       "tgden_url": "https://tgden.com/en/chat/vakansiit?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "moskva_vakhta_udalennaya_rf",
       "title": "РАБОТА | ВАКАНСИИ",
-      "members_count": 302985,
+      "members_count": 302558,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/moskva_vakhta_udalennaya_rf",
       "tgden_url": "https://tgden.com/en/chat/moskva_vakhta_udalennaya_rf?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "moskvan_rabota",
       "title": "МОСКВА Работа | Вакансии в Москве | МО | МСК |",
-      "members_count": 285793,
+      "members_count": 284496,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/moskvan_rabota",
       "tgden_url": "https://tgden.com/en/chat/moskvan_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "maskva_tayanch1",
       "title": "MOSKVADA ISHLAR РАБОТА",
-      "members_count": 274378,
+      "members_count": 273465,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/maskva_tayanch1",
       "tgden_url": "https://tgden.com/en/chat/maskva_tayanch1?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "maskvadagi_tayanch",
       "title": "Внимание Работа Элонлари",
-      "members_count": 258148,
+      "members_count": 257027,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/maskvadagi_tayanch",
       "tgden_url": "https://tgden.com/en/chat/maskvadagi_tayanch?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ekaterinburgev",
       "title": "Работа Вакансии Новосибирск Красноярск",
-      "members_count": 233105,
+      "members_count": 232844,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ekaterinburgev",
       "tgden_url": "https://tgden.com/en/chat/ekaterinburgev?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "tayanchuyish",
       "title": "Москва Работа | TAYANCH MOSKVA",
-      "members_count": 231662,
+      "members_count": 231265,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/tayanchuyish",
       "tgden_url": "https://tgden.com/en/chat/tayanchuyish?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "zelenograd6",
       "title": "Зеленоград Работа | Вакансии",
-      "members_count": 199998,
+      "members_count": 199996,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/zelenograd6",
       "tgden_url": "https://tgden.com/en/chat/zelenograd6?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "dennochishru",
       "title": "ДЕНЬ-НОЧЬ РАБОТА, КВАРТИРА, МОСКВА.",
-      "members_count": 198944,
+      "members_count": 196128,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/dennochishru",
       "tgden_url": "https://tgden.com/en/chat/dennochishru?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "maskvaish_tayanch_kvartira",
       "title": "Москвада🇷🇺Внимание Работа",
-      "members_count": 199101,
+      "members_count": 199732,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/maskvaish_tayanch_kvartira",
       "tgden_url": "https://tgden.com/en/chat/maskvaish_tayanch_kvartira?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
-      "username": "mari_vakansii",
-      "title": "Мари про вакансии — инфобизнес",
-      "members_count": 189673,
+      "username": "tayanch_moskvaishlar",
+      "title": "внимание москва работа N°1",
+      "members_count": 190777,
       "country": "ru",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=ru&category=jobs&sort=relevance&limit=12",
-      "telegram_url": "https://t.me/mari_vakansii",
-      "tgden_url": "https://tgden.com/en/chat/mari_vakansii?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "telegram_url": "https://t.me/tayanch_moskvaishlar",
+      "tgden_url": "https://tgden.com/en/chat/tayanch_moskvaishlar?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "turkiyada_vakansiya",
       "title": "Turkiyada ishlar 🇺🇿🇹🇷",
-      "members_count": 54835,
+      "members_count": 54739,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/turkiyada_vakansiya",
       "tgden_url": "https://tgden.com/en/chat/turkiyada_vakansiya?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "turkiyau",
       "title": "Turkiyada Ishlar | O'zbeklar uchun",
-      "members_count": 31243,
+      "members_count": 31223,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/turkiyau",
       "tgden_url": "https://tgden.com/en/chat/turkiyau?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "turkiyadaa_ishlar",
       "title": "🇹🇷TURKIYADAGI 🇺🇿ÖZBEKLARGA🇺🇿ISH🤝",
-      "members_count": 18887,
+      "members_count": 18618,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/turkiyadaa_ishlar",
       "tgden_url": "https://tgden.com/en/chat/turkiyadaa_ishlar?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "mersin_777",
       "title": "МЕРСИН ЧАТ | ЖИЗНЬ•РАБОТА•ЗНАКОМСТВА",
-      "members_count": 13961,
+      "members_count": 13969,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/mersin_777",
       "tgden_url": "https://tgden.com/en/chat/mersin_777?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "turtsiarabota",
       "title": "Турция работа",
-      "members_count": 9508,
+      "members_count": 9506,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/turtsiarabota",
       "tgden_url": "https://tgden.com/en/chat/turtsiarabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "rabota_inturkey",
       "title": "Работа в Турции",
-      "members_count": 6862,
+      "members_count": 6868,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/rabota_inturkey",
       "tgden_url": "https://tgden.com/en/chat/rabota_inturkey?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "stambyl_rabota",
       "title": "Стамбул работа",
-      "members_count": 6754,
+      "members_count": 6751,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/stambyl_rabota",
       "tgden_url": "https://tgden.com/en/chat/stambyl_rabota?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "antalia_work",
       "title": "Анталья | Турция - Работа Вакансии",
-      "members_count": 5973,
+      "members_count": 5974,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/antalia_work",
       "tgden_url": "https://tgden.com/en/chat/antalia_work?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "turkworks",
       "title": "ТУРЦИЯ РАБОТА: ВАКАНСИИ И РЕЗЮМЕ",
-      "members_count": 5634,
+      "members_count": 5597,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/turkworks",
       "tgden_url": "https://tgden.com/en/chat/turkworks?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "job_in_tr",
       "title": "Работа в Турции",
-      "members_count": 4938,
+      "members_count": 4947,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/job_in_tr",
       "tgden_url": "https://tgden.com/en/chat/job_in_tr?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "rabota_fethie",
       "title": "Услуги Работа Фетхие",
-      "members_count": 4844,
+      "members_count": 4852,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/rabota_fethie",
       "tgden_url": "https://tgden.com/en/chat/rabota_fethie?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "stambul_work",
       "title": "Стамбул | Турция - Работа Вакансии",
-      "members_count": 4021,
+      "members_count": 4024,
       "country": "tr",
       "topic": "jobs",
       "source": "https://tgden.com/api/v1/chats?country=tr&category=jobs&sort=relevance&limit=12",
       "telegram_url": "https://t.me/stambul_work",
       "tgden_url": "https://tgden.com/en/chat/stambul_work?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ingiliztilidan",
       "title": "INGLIZ QUIZ",
-      "members_count": 1911,
+      "members_count": 1925,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ingiliztilidan",
       "tgden_url": "https://tgden.com/en/chat/ingiliztilidan?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "biologiya_kimyo_quiz_testlari_uz",
       "title": "BIOLOGIYA | KIMYO Quiz Testlar",
-      "members_count": 38782,
+      "members_count": 38708,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/biologiya_kimyo_quiz_testlari_uz",
       "tgden_url": "https://tgden.com/en/chat/biologiya_kimyo_quiz_testlari_uz?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ingilizga",
       "title": "Ingliz tilidan testlar",
-      "members_count": 35266,
+      "members_count": 35050,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ingilizga",
       "tgden_url": "https://tgden.com/en/chat/ingilizga?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ingiliz_quiz_testt",
       "title": "INGLIZ TILIDAN QUIZ",
-      "members_count": 27261,
+      "members_count": 28479,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ingiliz_quiz_testt",
       "tgden_url": "https://tgden.com/en/chat/ingiliz_quiz_testt?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "kimyo_biologiya_quiz_testlaruzb",
       "title": "🌱KIMYO BIOLOGIYA QUIZ TESTLAR 🌱",
-      "members_count": 24916,
+      "members_count": 24891,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/kimyo_biologiya_quiz_testlaruzb",
       "tgden_url": "https://tgden.com/en/chat/kimyo_biologiya_quiz_testlaruzb?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "e_maktab_rus_tili",
       "title": "ЭЛИТНАЯ ШКОЛА.РУССКИЙ ЯЗЫК + HD TV",
-      "members_count": 22484,
+      "members_count": 22459,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/e_maktab_rus_tili",
       "tgden_url": "https://tgden.com/en/chat/e_maktab_rus_tili?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ingliztestlarr",
       "title": "Ingiliz tilidan | Quiz testlar📘",
-      "members_count": 18355,
+      "members_count": 18290,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ingliztestlarr",
       "tgden_url": "https://tgden.com/en/chat/ingliztestlarr?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "kimyo_biologiyax",
       "title": "BIOLOGIYA KIMYO QUIZ TESTLAR",
-      "members_count": 17134,
+      "members_count": 17104,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/kimyo_biologiyax",
       "tgden_url": "https://tgden.com/en/chat/kimyo_biologiyax?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ingliz_sertifikat_testlar",
       "title": "INGLIZ TILI | Quiz Testlar",
-      "members_count": 16140,
+      "members_count": 16105,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ingliz_sertifikat_testlar",
       "tgden_url": "https://tgden.com/en/chat/ingliz_sertifikat_testlar?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
       "username": "ingliz_testi",
       "title": "INGLIZ QUIZ",
-      "members_count": 14384,
+      "members_count": 14352,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
       "telegram_url": "https://t.me/ingliz_testi",
       "tgden_url": "https://tgden.com/en/chat/ingliz_testi?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "checked_at": "2026-12-25T12:12:02Z"
     },
     {
-      "username": "ingliz_tili_testlarim",
-      "title": "Ingliz tili",
-      "members_count": 13999,
+      "username": "garvard",
+      "title": "QUIZ TESTLAR",
+      "members_count": 14428,
       "country": "uz",
       "topic": "education",
       "source": "https://tgden.com/api/v1/chats?country=uz&category=education&sort=relevance&limit=12",
-      "telegram_url": "https://t.me/ingliz_tili_testlarim",
-      "tgden_url": "https://tgden.com/en/chat/ingliz_tili_testlarim?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
-      "checked_at": "2026-12-24T12:26:04Z"
+      "telegram_url": "https://t.me/garvard",
+      "tgden_url": "https://tgden.com/en/chat/garvard?utm_source=github&utm_medium=open_data&utm_campaign=telegram_community_map",
+      "checked_at": "2026-12-25T12:12:02Z"
     }
   ]
 }
